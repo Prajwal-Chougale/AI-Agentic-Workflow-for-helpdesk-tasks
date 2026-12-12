@@ -1,0 +1,17 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office temp / lock files
+~$*
+*.tmp
+
+# Never commit secrets or raw exports
+*.env
+.env*
+secrets*
+*_unredacted*
+raw-screenshots/
