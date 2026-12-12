@@ -115,7 +115,7 @@ Full flow canvas in Copilot Studio:
 2. **Agent 1** searches the company knowledge sources.
 3. **Classify** chooses one of three paths:
    - **Answer found** → [Workflow 1](#workflow-1--knowledge-answer--satisfaction-check)
-   - **No answer / Other** → [Workflow 2](#workflow-2--department-routing-to-a-human-expert)
+   - **No answer redirect to user** → [Workflow 2](#workflow-2--department-routing-to-a-human-expert)
    - **Feedback** → [Workflow 3](#workflow-3--feedback-collection)
 
 ---
