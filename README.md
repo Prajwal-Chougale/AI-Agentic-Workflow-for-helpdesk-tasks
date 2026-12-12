@@ -191,42 +191,6 @@ All test runs in Copilot Studio **Activity** finished with status **Succeeded**.
 
 ---
 
-## Repository Structure
-```
-ALIA-Agentic-Workflow/
-├── README.md
-├── LICENSE
-├── .gitignore
-├── docs/
-│   ├── architecture.png          # Architecture diagram
-│   ├── architecture.mmd          # Mermaid source of the diagram
-│   ├── PUBLISHING_GUIDE.md       # How this repo was published to GitHub
-│   └── GITHUB_PROFILE_TEXT.md    # Repo description, topics, LinkedIn post
-├── screenshots/
-│   ├── 00-overview/
-│   ├── workflow-1-knowledge-answer-escalation/
-│   ├── workflow-2-department-routing/
-│   └── workflow-3-feedback-collection/
-└── test-cases/
-    ├── test-questions.md
-    └── List_of_questions_tested_on_ALIA.xlsx
-```
-
----
-
-## How to Rebuild ALIA
-You can rebuild ALIA in your own Copilot Studio environment:
-1. In **Copilot Studio**, create a new **Agent flow** with a manual trigger and a text input called *"How can I help you"*.
-2. Add a **Compose** step for the question and an **Initialize variable** step.
-3. Add an **Agent** step (Agent 1) and connect your knowledge sources, such as the employee handbook and holiday calendar.
-4. Add a **Classify** step with these categories: *Got answer*, *Not got*, *Feedback*, *Other*.
-5. **Got answer** branch: add Agent 2 (format the answer) → **Post message in a chat or channel** (Teams) → **Request information** (Yes/No satisfaction) → **Condition**.
-6. **Not got** branch and **No** from the condition: add a **Decision** step (HR / Finance / Sales / Others) → a **Request information** step for each department's contact → **Post message** to the employee.
-7. **Feedback** branch: add **Request information** (event + feedback) → **Post message** to HR.
-8. **Publish** the flow, then test it from **Activity**.
-
----
-
 ## Key Learnings
 - Using AI **Classify / Decision** steps keeps routing logic simple instead of building nested conditions.
 - **Human-in-the-loop** means the employee always gets an answer, even when the AI doesn't know it.
@@ -244,7 +208,7 @@ You can rebuild ALIA in your own Copilot Studio environment:
 
 ## Author
 **Prajwal Annasab Chougale**
-LinkedIn: [your-linkedin-url] · GitHub: [@your-username]
+LinkedIn: [[your-linkedin-url](https://www.linkedin.com/in/prajwal-chougale-4101b7213/)] · GitHub: [@Prajwal-Chougale]
 
 ## License
 This project is licensed under the [MIT License](LICENSE). Screenshots are for demonstration only.
