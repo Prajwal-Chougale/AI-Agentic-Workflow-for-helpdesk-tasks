@@ -7,7 +7,7 @@
 ![Status](https://img.shields.io/badge/Status-Published%20%26%20Tested-success)
 
 **ALIA** is an AI helpdesk agent for employees, built with **Microsoft Copilot Studio agent flows**.
-An employee asks a question. ALIA looks for the answer in company knowledge (the employee handbook and holiday calendar) and replies in **Microsoft Teams**.
+An employee asks a question. ALIA looks for the answer in company knowledge (the employee handbook, calendar, other documents given and other policy documents) and replies in **Microsoft Teams**.
 If ALIA can't find an answer, or the employee isn't happy with it, ALIA **sends the question to the right person in HR, Finance, Sales or another team**.
 That person's answer goes back to the employee in Teams. ALIA also collects **event feedback** and passes it to HR.
 
