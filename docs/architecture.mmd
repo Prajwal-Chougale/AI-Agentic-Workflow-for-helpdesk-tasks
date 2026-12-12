@@ -1,0 +1,24 @@
+flowchart LR
+    U([Employee<br/>'How can I help you?']) --> P[Compose question<br/>+ Initialize variable]
+    P --> A1[Agent 1<br/>Main AI agent]
+    KB[(Knowledge<br/>Employee handbook<br/>Holiday calendar)] <--> A1
+    A1 --> C{Classify - AI}
+
+    C -- Answer found --> A2[Agent 2<br/>Format answer + sources]
+    A2 --> T1[Post answer to Teams]
+    T1 --> H1[/Human review:<br/>Are you satisfied? Yes/No/]
+    H1 --> IF{Satisfied?}
+    IF -- Yes --> E([End])
+    IF -- No --> D
+
+    C -- No answer / Other --> D{Decision - AI<br/>Which department?}
+    D --> HR[/HR expert/]
+    D --> FIN[/Finance expert/]
+    D --> SAL[/Sales expert/]
+    D --> OTH[/Others expert/]
+    HR & FIN & SAL & OTH --> T2[Post expert answer to Teams]
+    T2 --> E
+
+    C -- Feedback --> F[/Taking input:<br/>Event + feedback/]
+    F --> T3[Post feedback to HR in Teams]
+    T3 --> E
