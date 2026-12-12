@@ -187,7 +187,7 @@ All test runs in Copilot Studio **Activity** finished with status **Succeeded**.
 - **Generative AI** – answers grounded in knowledge sources
 - **Human-in-the-loop** – *Request information* actions
 - **Microsoft Teams connector** – posts messages and adaptive cards
-- **Knowledge sources** – employee handbook (PDF), holiday calendar (Excel)
+- **Knowledge sources** – employee handbooks , holiday calendars , Other private data files (but they are not confidential one), Also one can give org. intranet website access
 
 ---
 
@@ -198,11 +198,10 @@ All test runs in Copilot Studio **Activity** finished with status **Succeeded**.
 - Including sources and a summary for the reviewer in each AI answer makes answers easier to trust and audit.
 
 ## Future Improvements
-- [ ] Publish ALIA as a Teams / Microsoft 365 Copilot agent so it's started by chat instead of a manual trigger
+- [ ] Publish ALIA as a Teams / Microsoft 365 Copilot agent so it's started by chat instead of a manual trigger, like adding it to intranet website.
 - [ ] Store designated contacts per department in environment variables or a SharePoint list
-- [ ] Log questions, answers and satisfaction results to a SharePoint list or Dataverse table for analytics
-- [ ] Remove internal citation tags (e.g. `[doc:...]`) from AI answers before posting to Teams
-- [ ] Add a timeout or reminder when the designated person doesn't respond
+- [ ] Log questions, answers and satisfaction results to a SharePoint list or Dataverse table for analytics so that next time it will be easy to refer.
+- [ ] Adding a timeout or reminder when the designated person doesn't respond
 
 ---
 
