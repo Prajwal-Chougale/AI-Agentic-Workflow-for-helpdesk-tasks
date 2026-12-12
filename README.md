@@ -208,7 +208,7 @@ All test runs in Copilot Studio **Activity** finished with status **Succeeded**.
 
 ## Author
 **Prajwal Annasab Chougale**
-LinkedIn: [[your-linkedin-url](https://www.linkedin.com/in/prajwal-chougale-4101b7213/)] · GitHub: [@Prajwal-Chougale]
+LinkedIn: [[LinkedIn](https://www.linkedin.com/in/prajwal-chougale-4101b7213/)] · GitHub: [[@Prajwal-Chougale](https://github.com/Prajwal-Chougale)]
 
 ## License
 This project is licensed under the [MIT License](LICENSE). Screenshots are for demonstration only.
